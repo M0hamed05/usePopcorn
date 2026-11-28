@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/usePopcorn/static/css/main.83bff566.css",
+    "main.js": "/usePopcorn/static/js/main.d11115cb.js",
+    "index.html": "/usePopcorn/index.html",
+    "main.83bff566.css.map": "/usePopcorn/static/css/main.83bff566.css.map",
+    "main.d11115cb.js.map": "/usePopcorn/static/js/main.d11115cb.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.83bff566.css",
+    "static/js/main.d11115cb.js"
+  ]
+}
