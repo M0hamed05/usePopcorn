@@ -2,6 +2,8 @@
 
 A React movie discovery and personal watchlist application powered by the **OMDb API**, featuring real-time movie search, custom interactive star ratings, reusable custom hooks, and persistent storage via Local Storage.
 
+🔗 **Live Demo:** [https://m0hamed05.github.io/usePopcorn/](https://m0hamed05.github.io/usePopcorn/)
+
 ---
 
 ## 🎥 Demo Preview
